@@ -8,9 +8,9 @@ date: 2019-04-03
 location: "Europe"
 ---
 
-My Faculty of Technical Sciences teachers' portal shows that I've supervised 9 Bechelor and 9 Master Theses since we transitioned to the 
+My Faculty of Technical Sciences teachers' portal shows that I've supervised 9 Bachelor and 9 Master Theses since we transitioned to the 
 Bologna process. In addition to that, there has been a few "old" students that I have supervised over the years. All in all, I seem to have 
-been a member of 51 thesis defence committees over the years. While I always consider it a priviledge when students select me to supervise their thesis
+been a member of 51 thesis defence committees over the years. While I always consider it a privilege when students select me to supervise their thesis
 work, as well as when colleagues invite me to take part in the committee, of particular note are the PhD students that I've mentored over the years.
 These are listed below.
 
@@ -20,6 +20,8 @@ PhD Thesis Supervision
 * Andras Anderla, “Metal artifact reduction method for images obtained from computed tomography”, FTS, Novi Sad, 2013.
 * Srdjan Sladojevic, “Quality driven streaming of multimedia content in wireless telecommunication networks”, FTS, Novi Sad, 2013.
 * Katarina Gavric, “Mining large amount of mobile object data”, FTS, Novi Sad, 2017.
+* Karlo Bala, “Strategic transport planning and optimization algorithms”, FTS, Novi Sad, 2021.
+* Cveta Majtanovic, “Automatic Enhancement of Image Memorability”, FTS/UNITN, 2022.
 
 Stay tuned for new entries...
 

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dubravko Culibrk"
 title_separator          : "-"
 name                     : &name "Dubravko Culibrk"
-description              : &description "Prof. of Information and Communication Systems, Dept. Industrial Engineering and Management, Faculty of Technical Sciences, University of Novi Sad"
+description              : &description "Deputy Technical Lead, Slovenian AI Factory; Visiting Researcher, Jožef Stefan Institute; Professor of Information Systems Engineering, University of Novi Sad"
 url                      : https://dculibrk.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dculibrk/dculibrk.github.io"
@@ -73,17 +73,17 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false # false (default), "google", "google-universal", "custom"
   google:
-    tracking_id          : UA-139040427-2
+    tracking_id          :
 
 
 # Site Author
 author:
   name             : "Prof. Dubravko Culibrk"
   avatar           : "GoogleScholarProfile.png"
-  bio              : "I am a Full Professor at the University of Novi Sad, a Tandemlaunch startup foundy Ambassador and an NVIDIA University Ambassador."
-  location         : "Novi Sad, Serbia"
+  bio              : "Deputy Technical Lead of the Slovenian AI Factory, Visiting Researcher at the Jožef Stefan Institute, Professor at the University of Novi Sad and an NVIDIA DLI University Ambassador."
+  location         : "Ljubljana, Slovenia"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.ca/citations?user=lgc4lkkAAAAJ&hl=en"
@@ -103,6 +103,7 @@ author:
   lastfm           :
   linkedin         : "dubravko-culibrk-44b8105"
   orcid            : "https://orcid.org/0000-0003-3417-1687"
+  sicris           : "https://cris.cobiss.net/ecris/si/sl/researcher/71330"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username

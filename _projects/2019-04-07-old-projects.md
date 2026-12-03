@@ -13,7 +13,7 @@ My research activities started during my PhD, with two projects I was working on
 * Center for Coastline Security Technologies, US Federal Earmark Research Project, Florida Atlantic University, USA, 2004-2006.
 * One Pass to Production, Motorola's sponsored research project, Florida Atlantic University, USA. 2003-2005.
 
-The top one resulted in research that was the core of my PhD and was coordinated by my mentor [Prof. Borko Furht](http://www.cse.fau.edu/~borko/).
+The top one resulted in research that was the core of my PhD and was coordinated by my mentor Prof. Borko Furht.
 I am eternally grateful for the help of my other advisors [Prof. Oge Marques](https://www.ogemarques.com/), [Prof. Hari Kalva](http://www.cse.fau.edu/~hari/index.html), who 
 steered me to computer vision and [Prof. Spyros Magliveras](https://en.wikipedia.org/wiki/Spyros_Magliveras), who introduced me to the 
 wonderful world of cryptography. 
